@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Institute Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* TOP HEADER */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            background: #2c3e50;
+            color: white;
+            padding: 15px 30px;
+        }
+
+        /* MOVING UPDATE */
+        .update {
+            background: #f1c40f;
+            padding: 10px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .update span {
+            display: inline-block;
+            padding-left: 100%;
+            animation: move 10s linear infinite;
+        }
+
+        @keyframes move {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #34495e;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .navbar a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            color: #f1c40f;
+        }
+
+        /* MAIN SECTION */
+        .main {
+            display: flex;
+            height: 300px;
+        }
+
+        .left, .center, .right {
+            padding: 20px;
+        }
+
+        .left {
+            width: 20%;
+            background: #ecf0f1;
+        }
+
+        .center {
+            width: 60%;
+            text-align: center;
+            background: skyblue;
+        }
+
+        .right {
+            width: 20%;
+            background: #ecf0f1;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .copyright {
+            background: #1a252f;
+            color: white;
+            text-align: center;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <div>My Institute</div>
+        <div><a href="#" style="color:white;">Student Login</a></div>
+    </div>
+
+    <!-- UPDATE -->
+    <div class="update">
+        <span>Admissions Open | New Courses Available | Contact for Details</span>
+    </div>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Certificate</a>
+        <a href="#">Course</a>
+        <a href="#">Fees Structure</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- LEFT -->
+        <div class="left">
+            <p>📱 WhatsApp</p>
+            <p>📘 Facebook</p>
+            <p>💼 LinkedIn</p>
+        </div>
+
+        <!-- CENTER -->
+        <div class="center">
+            <h1>My Institute Name</h1>
+            <p>Welcome to our institute website</p>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right">
+            <h3>Blog</h3>
+            <p>Latest updates here...</p>
+            <h3>Advertisement</h3>
+            <p>Ads section</p>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        Location: Chennai, Tamil Nadu
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="copyright">
+        © 2026 My Institute | All Rights Reserved
+    </div>
+
+</body>
+</html>
